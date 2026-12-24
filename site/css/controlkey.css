@@ -1,0 +1,129 @@
+/* CalbarTech: página do Control Key. A base (abertura, visita em 3D, dúvidas, contato) está em projeto.css. */
+
+/* ---------- Configuração: fita que rola para o lado ---------- */
+.trilha {
+  counter-reset: t;
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: 4px max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))) 18px;
+  scroll-padding-left: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
+  scrollbar-color: #2f5a4f transparent;
+}
+.trilha li {
+  counter-increment: t;
+  flex: 0 0 min(78vw, 380px);
+  scroll-snap-align: start;
+}
+.trilha img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.trilha p {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  color: var(--tinta);
+  font-weight: 500;
+  line-height: 1.4;
+}
+.trilha p::before {
+  content: counter(t);
+  flex: none;
+  width: 1.1em;
+  font: 700 20px/1.2 var(--font-title);
+  color: var(--acento);
+}
+
+/* ---------- Evolução ---------- */
+.versoes {
+  display: grid;
+  gap: 36px;
+  align-items: end;
+}
+.versoes img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 26px 44px -30px rgba(18, 49, 42, 0.8);
+}
+.versoes li:first-child img {
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  object-position: top;
+}
+.versoes h3 {
+  margin-top: 18px;
+  font: 700 30px/1 var(--font-title);
+  letter-spacing: -0.02em;
+  color: var(--tinta);
+}
+.versoes p {
+  margin-top: 8px;
+  max-width: 46ch;
+}
+
+/* ---------- Planos ---------- */
+.planos {
+  display: grid;
+  gap: 18px;
+}
+.planos article {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  justify-items: start;
+  padding: 30px 26px;
+  border-radius: 16px;
+  border: 1px solid #26463e;
+}
+.planos__cheio {
+  background: #12312a;
+}
+.planos h3 {
+  font: 600 20px/1.2 var(--font-title);
+  color: var(--tinta);
+}
+.planos__valor {
+  font: 700 clamp(2rem, 1.5rem + 1.6vw, 2.8rem)/1 var(--font-title);
+  letter-spacing: -0.03em;
+  color: var(--tinta);
+}
+.planos ul {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.planos li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+}
+.planos li::before {
+  content: '✓';
+  color: var(--acento);
+  font-weight: 700;
+}
+
+@media (min-width: 800px) {
+  /* cada versão ocupa mais espaço que a anterior */
+  .versoes {
+    grid-template-columns: 0.8fr 1fr 1.35fr;
+    gap: 32px;
+    align-items: start;
+  }
+  .versoes li {
+    display: grid;
+    grid-template-rows: 300px auto auto;
+  }
+  .versoes img {
+    align-self: end;
+  }
+  .planos {
+    grid-template-columns: 1fr 1.25fr;
+  }
+  .planos article {
+    padding: 40px;
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.github/
+site/js/cena.js
+*.html
+site/assets/
+*.md
+package-lock.json

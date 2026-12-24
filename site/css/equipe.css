@@ -1,0 +1,218 @@
+/* =========================================================
+   CalbarTech: a equipe que monta a página conforme a rolagem (js/equipe.js)
+   As classes daqui só existem enquanto algo está sendo montado. Sem JavaScript ou com
+   "reduzir movimento", a página aparece pronta.
+   ========================================================= */
+body.tem-equipe {
+  position: relative;
+}
+.eq-espera {
+  opacity: 0 !important;
+}
+.eq-falta {
+  color: transparent !important;
+}
+.eq-pintura {
+  background:
+    linear-gradient(var(--fundo), var(--fundo)) 0 0 / var(--eq, 0%) 100% no-repeat,
+    repeating-linear-gradient(90deg, rgba(48, 106, 255, 0.1) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(rgba(48, 106, 255, 0.1) 0 1px, transparent 1px 48px),
+    var(--bg) !important;
+}
+.fala,
+.pj .pj-fala {
+  --fundo: #2358e8;
+}
+
+/* Camada por cima da página: não recebe toque nem aparece para leitor de tela */
+.eq {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  overflow: clip;
+  pointer-events: none;
+  contain: layout style;
+  font: 500 12px/1 var(--font-mono);
+}
+.na-viagem .eq {
+  display: none;
+}
+
+.eq-caixa {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 1px solid #6e99ff;
+  background: rgba(48, 106, 255, 0.12);
+  transition: opacity 0.25s;
+}
+.eq-caixa.is-cheia {
+  background: none;
+}
+.eq-caixa i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: #fff;
+  border: 1px solid #306aff;
+}
+.eq-caixa i:nth-of-type(1) {
+  left: -4px;
+  top: -4px;
+}
+.eq-caixa i:nth-of-type(2) {
+  right: -4px;
+  top: -4px;
+}
+.eq-caixa i:nth-of-type(3) {
+  left: -4px;
+  bottom: -4px;
+}
+.eq-caixa i:nth-of-type(4) {
+  right: -4px;
+  bottom: -4px;
+}
+.eq-caixa span {
+  position: absolute;
+  left: -1px;
+  bottom: 100%;
+  padding: 4px 7px;
+  background: #306aff;
+  color: #fff;
+  white-space: nowrap;
+  font-size: 11px;
+}
+.eq-caixa.is-direita span {
+  left: auto;
+  right: -1px;
+}
+
+.eq-agente {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: opacity 0.3s;
+  will-change: transform;
+}
+.eq-agente > div {
+  animation: eq-flutua 3.4s ease-in-out infinite;
+}
+.eq-agente:nth-of-type(even) > div {
+  animation-duration: 4.3s;
+  animation-direction: reverse;
+}
+.eq-agente svg {
+  width: 18px;
+  height: 20px;
+  fill: var(--cor);
+  stroke: #070c1a;
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
+}
+.eq-agente b {
+  position: absolute;
+  left: 15px;
+  top: 17px;
+  padding: 6px 9px;
+  border-radius: 3px 9px 9px 9px;
+  background: var(--cor);
+  color: #070c1a;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px -4px rgba(0, 0, 0, 0.5);
+}
+.eq-agente.is-virado b {
+  left: auto;
+  right: 4px;
+  border-radius: 9px 3px 9px 9px;
+}
+@keyframes eq-flutua {
+  50% {
+    transform: translate(3px, -6px);
+  }
+}
+.sem-movimento .eq-agente > div {
+  animation: none;
+}
+
+.eq-barra {
+  position: fixed;
+  z-index: 45;
+  left: 50%;
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 0 0 16px;
+  border-radius: 999px;
+  background: #0c1428;
+  border: 1px solid #2c3a63;
+  color: #fff;
+  font: 500 14px/1 var(--font-body);
+  white-space: nowrap;
+  transform: translateX(-50%);
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
+}
+.eq-barra::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #4be08f;
+}
+.eq-barra button {
+  min-height: 44px;
+  padding: 0 16px 0 10px;
+  border: 0;
+  background: none;
+  color: #8fe9f8;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.na-viagem .eq-barra,
+.eq-barra.is-quieta:not(:focus-within) {
+  opacity: 0;
+  visibility: hidden;
+}
+.eq.is-saindo .eq-agente {
+  opacity: 0;
+}
+/* Sem margem sobrando dos lados, quem está livre sai da frente do texto */
+@media (max-width: 1279px) {
+  .eq-agente.is-livre {
+    opacity: 0;
+  }
+}
+@media (max-width: 700px) {
+  .eq {
+    font-size: 11px;
+  }
+  .eq-agente b {
+    padding: 5px 7px;
+  }
+  .eq-barra {
+    left: 16px;
+    bottom: 20px;
+    transform: none;
+    font-size: 13px;
+  }
+}
+/* Celular estreito: a barra sobe, para não cobrir o botão de WhatsApp */
+@media (max-width: 374px) {
+  .eq-barra {
+    bottom: 92px;
+  }
+}
+@media print {
+  .eq,
+  .eq-barra {
+    display: none;
+  }
+}

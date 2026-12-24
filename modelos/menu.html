@@ -1,0 +1,19 @@
+      <nav class="nav" id="menu" aria-label="{{t:menu}}">
+        <ul>
+          <li><a href="{{inicio}}">{{t:inicio}}</a></li>
+          <li><a href="{{ancora}}servicos">{{t:servicos}}</a></li>
+          <li class="nav__has-sub">
+            <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="submenu-portfolio">{{t:portfolio}} <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <ul class="nav__sub" id="submenu-portfolio">
+{{projetos}}
+            </ul>
+          </li>
+          <li><a href="{{ancora}}como-funciona">{{t:como}}</a></li>
+          <li><a href="{{ancora}}sobre">{{t:sobre}}</a></li>
+          <li><a href="#contato">{{t:contato}}</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="{{zap-pagina}}" target="_blank" rel="noopener">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-chat"/></svg>
+          {{t:zap}}
+        </a>
+      </nav>

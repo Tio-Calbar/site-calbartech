@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Captá Gestão: CRM e Marketing para faculdades | CalbarTech</title>
+  <meta name="description" content="A planilha de contatos de uma faculdade virou um sistema em tempo real, com CRM e Marketing. Veja as telas e como foi construído.">
+  <link rel="canonical" href="https://calbartech.com.br/capta">
+  <link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/capta">
+  <link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/capta">
+  <link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/capta">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CalbarTech">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://calbartech.com.br/capta">
+  <meta property="og:title" content="Captá Gestão: CRM e Marketing para faculdades">
+  <meta property="og:description" content="A planilha de contatos de uma faculdade virou um sistema em tempo real, com CRM e Marketing. Veja as telas e como foi construído.">
+  <meta property="og:image" content="https://calbartech.com.br/assets/capta/capta-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Planilha de leads virando a tela do Captá Gestão">
+  <meta name="twitter:card" content="summary_large_image">
+
+{{cabeca}}
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Captá Gestão",
+    "operatingSystem": "Web",
+    "applicationCategory": "BusinessApplication",
+    "description": "Sistema de captação de alunos para instituições de ensino: distribuição de leads, atendimento e gestão da equipe em tempo real.",
+    "url": "https://calbartech.com.br/capta",
+    "inLanguage": "pt-BR",
+    "author": { "@type": "Organization", "name": "CalbarTech", "url": "https://calbartech.com.br/" }
+  }
+  </script>
+</head>
+<body class="page-capta">
+{{simbolos}}
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+{{topo}}
+
+  <main id="conteudo" class="pj pj--cp">
+    <!-- ========== Início: a planilha vira o Captá conforme a rolagem ========== -->
+    <section class="cp-sheet" id="inicio" aria-labelledby="cp-t">
+      <div class="cp-sheet__sticky">
+        <div class="container cp-sheet__layout">
+          <div class="cp-sheet__text">
+            <a class="pj-volta" href="./#portfolio">Voltar ao portfólio</a>
+            <p class="estado">Em uso em uma faculdade do RS</p>
+            <h1 id="cp-t" translate="no">Captá Gestão</h1>
+            <p class="pj-resumo">A planilha de contatos de uma faculdade virou um sistema em tempo real.</p>
+            <ol class="cp-steps" data-cp-steps>
+              <li class="is-on"><button type="button" class="cp-step" data-cp-go="0"><b>Planilha</b>O mesmo aluno aparece duas vezes e ninguém sabe quem já ligou.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="1"><b>Limpeza</b>Nomes e telefones são padronizados. Os repetidos viram um só.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="2"><b>Distribuição</b>Cada contato fica com uma vendedora. O banco de dados garante isso, mesmo com a equipe toda on-line.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="3"><b>Fila</b>O contato chega com prazo, temperatura e WhatsApp a um clique.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="4"><b>Captá</b>A vendedora atende e a gestão acompanha ao vivo.</button></li>
+            </ol>
+            <a class="btn pj-btn cp-sheet__cta" href="#crm">Ver o sistema por dentro</a>
+          </div>
+          <div class="cp-sheet__right">
+            <div class="cp-xl" data-cp-xl aria-hidden="true">
+              <div class="cp-xl__top">
+                <span class="cp-xl__excel"><i class="cp-xl__x">X</i>contatos_2026_final_v3.xlsx</span>
+                <span class="cp-xl__app"><svg><use href="#capta-mark"/></svg><b>Captá</b> <em>Expansão</em> <span class="cp-xl__online">On-line</span></span>
+              </div>
+              <div class="cp-xl__formula"><span>fx</span>=CONT.SE(A:A;A2)</div>
+              <div class="cp-xl__grid">
+              <div class="cp-r cp-r--head"><span class="cp-c cp-c--n"></span><span class="cp-c">Contato</span><span class="cp-c">Curso</span><span class="cp-c cp-c--o">Origem</span><span class="cp-c">Quem ligou</span></div>
+              <div class="cp-r is-bad"><span class="cp-c cp-c--n">2</span><span class="cp-c"><i class="cp-t cp-t--q">Quente</i>Contato 014</span><span class="cp-c">Direito</span><span class="cp-c cp-c--o">Instagram</span><span class="cp-c cp-c--who"><span class="a">Vend. 1 e 2</span><span class="b"><i class="cp-own" style="--o:#A79FFF">1</i>Vendedora 1</span></span><span class="cp-acts"><i>WhatsApp</i><i>Ligar</i></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">3</span><span class="cp-c"><i class="cp-t cp-t--m">Morno</i>Contato 015</span><span class="cp-c">Psicologia</span><span class="cp-c cp-c--o">Site</span><span class="cp-c cp-c--who"><span class="a">Vendedora 2</span><span class="b"><i class="cp-own" style="--o:#FFA98F">2</i>Vendedora 2</span></span><span class="cp-acts"><i>WhatsApp</i><i>Ligar</i></span></div>
+              <div class="cp-r is-bad"><span class="cp-c cp-c--n">4</span><span class="cp-c"><i class="cp-t cp-t--f">Frio</i>Contato 016</span><span class="cp-c">Administração</span><span class="cp-c cp-c--o">Patrocinado</span><span class="cp-c cp-c--who"><span class="a">sem registro</span><span class="b"><i class="cp-own" style="--o:#3DD68C">3</i>Vendedora 3</span></span><span class="cp-acts"><i>WhatsApp</i><i>Ligar</i></span></div>
+              <div class="cp-r is-bad is-dup"><span class="cp-c cp-c--n">5</span><span class="cp-c">Contato 014</span><span class="cp-c">direito</span><span class="cp-c cp-c--o">insta</span><span class="cp-c cp-c--who"><span class="a">Vendedora 2</span></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">6</span><span class="cp-c"><span class="a">contato 017</span><span class="b"><i class="cp-t cp-t--q">Quente</i>Contato 017</span></span><span class="cp-c"><span class="a">enfermagem</span><span class="b">Enfermagem</span></span><span class="cp-c cp-c--o"><span class="a">whats</span><span class="b">WhatsApp</span></span><span class="cp-c cp-c--who"><span class="a">sem registro</span><span class="b"><i class="cp-own" style="--o:#A79FFF">1</i>Vendedora 1</span></span><span class="cp-acts"><i>WhatsApp</i><i>Ligar</i></span></div>
+              <div class="cp-r is-bad is-dup"><span class="cp-c cp-c--n">7</span><span class="cp-c">CONTATO 015</span><span class="cp-c">Psico</span><span class="cp-c cp-c--o">site</span><span class="cp-c cp-c--who"><span class="a">sem registro</span></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">8</span><span class="cp-c"><span class="a">Contato 18</span><span class="b"><i class="cp-t cp-t--m">Morno</i>Contato 018</span></span><span class="cp-c">Pedagogia</span><span class="cp-c cp-c--o">Lista escola</span><span class="cp-c cp-c--who"><span class="a">sem registro</span><span class="b"><i class="cp-own" style="--o:#FFA98F">2</i>Vendedora 2</span></span><span class="cp-acts"><i>WhatsApp</i><i>Ligar</i></span></div>
+              </div>
+            </div>
+            <div class="cp-final"><div class="palco3d palco3d--monitor" data-aparelho="monitor" data-giro="0.7" data-perto="0.9" data-apagado><img src="assets/capta/exp-fila.webp" width="1920" height="1200" decoding="async" alt="Tela da vendedora no Captá, com a fila do dia em quatro listas"></div></div>
+            <ul class="cp-metrics" data-cp-metrics>
+              <li class="is-bad"><b data-m="dup">2</b><span>repetidos</span></li>
+              <li class="is-bad"><b data-m="own">4</b><span>sem dono</span></li>
+              <li class="is-bad"><b data-m="ready">0</b><span>na fila</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cp-sheet__bar" aria-hidden="true"><i data-cp-progress></i></div>
+      </div>
+    </section>
+
+    <section class="fatos" aria-label="O Captá em números">
+      <ul class="container">
+        <li><b>2 dias</b><span>do primeiro código ao teste com a equipe</span></li>
+        <li><b>2 módulos</b><span>em uso: CRM e Marketing</span></li>
+        <li><b>304</b><span>testes automáticos no aplicativo</span></li>
+        <li><b>1 vendedora</b><span>por contato, garantido pelo banco</span></li>
+      </ul>
+    </section>
+
+    <section class="pj-sec visita" id="crm" data-visita aria-labelledby="crm-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="crm-t">CRM: do primeiro contato à matrícula</h2><p class="lead">É o módulo da equipe de vendas da faculdade, chamado de Expansão. As telas são do modo demonstração, com dados inventados.</p><button class="pj-pausa" type="button" data-pausa data-pausar="Pausar movimento" data-continuar="Continuar movimento" hidden>Pausar movimento</button></div>
+        <div class="visita__grade">
+          <div class="visita__aparelho">
+            <div class="palco3d palco3d--monitor" data-aparelho="monitor" data-manual data-giro="0.55" data-perto="0.92">
+            <img src="assets/capta/exp-importar.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Importação de uma planilha com várias abas, com duplicados e números inválidos contados" data-menor class="is-atual">
+            <img src="assets/capta/exp-fila.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Fila da vendedora em quatro listas: Próximo da fila, Mensagens, Follow-up e Remarketing" data-menor>
+            <img src="assets/capta/exp-lead.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Painel do contato com a mensagem sugerida e os atalhos do teclado" data-menor>
+            <img src="assets/capta/exp-gestao.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Visão do gestor com alertas, equipe ao vivo e pausas do dia" data-menor>
+            <img src="assets/capta/exp-metricas.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Métricas com funil, objeções, origem e campanha" data-menor>
+            <img src="assets/capta/exp-produtividade.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Produtividade com a linha do tempo do computador e das pausas de cada pessoa" data-menor>
+            </div>
+          </div>
+          <ol class="visita__passos">
+          <li class="visita__passo is-ativo"><h3>A planilha entra inteira</h3><p>A gestão arrasta o arquivo e o Captá lê todas as abas. Ele reconhece as colunas, une os repetidos, separa os números inválidos e mostra o resultado antes de gravar.</p><button type="button" class="ampliar" data-ampliar="0">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>Quatro listas dizem quem chamar agora</h3><p>Próximo da fila, Mensagens, Follow-up e Remarketing. O contato muda de lista sozinho conforme a conversa anda, e o que venceu ganha uma faixa laranja.</p><button type="button" class="ampliar" data-ampliar="1">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>A mensagem certa já vem pronta</h3><p>Ao abrir o contato, o Captá sugere o texto para aquele momento e aquele curso. A vendedora envia no WhatsApp e registra a resposta com um clique ou pelo teclado.</p><button type="button" class="ampliar" data-ampliar="2">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>A gestão vê o que precisa de atenção</h3><p>Os follow-ups vencidos aparecem no topo, com a opção de redistribuir. Logo abaixo, quem está on-line ou em pausa, com quantos contatos em cada lista.</p><button type="button" class="ampliar" data-ampliar="3">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>Do anúncio à matrícula, em números</h3><p>Quantos foram abordados, responderam, avançaram e fecharam. As objeções mais comuns e o retorno de cada campanha ficam lado a lado.</p><button type="button" class="ampliar" data-ampliar="4">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>O dia da equipe em uma linha do tempo</h3><p>O tempo ativo no computador aparece ao lado das pausas registradas no Captá. Ranking, comissões e cliente oculto ficam nas abas ao lado.</p><button type="button" class="ampliar" data-ampliar="5">Ver a tela inteira</button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Marketing ========== -->
+
+    <section class="pj-sec visita" id="marketing" data-visita aria-labelledby="marketing-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="marketing-t">Marketing: da ideia à entrega aprovada</h2><p class="lead">O segundo módulo em uso organiza a equipe de comunicação, com o mesmo login do CRM. As telas também são da demonstração.</p></div>
+        <div class="visita__grade">
+          <div class="visita__aparelho">
+            <div class="palco3d palco3d--monitor" data-aparelho="monitor" data-manual data-giro="0.55" data-perto="0.92">
+            <img src="assets/capta/mkt-quadro.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Quadro do Marketing com campanha em destaque e quatro colunas" data-menor class="is-atual">
+            <img src="assets/capta/mkt-tarefa.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Tarefa aberta com canais, checklist, observações e linha do tempo" data-menor>
+            <img src="assets/capta/mkt-conversa.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Conversa do Marketing aberta ao lado do quadro" data-menor>
+            <img src="assets/capta/mkt-calendario.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Calendário do mês com prazos, publicações e reservas da sala" data-menor>
+            <img src="assets/capta/mkt-sala.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Agenda da sala de gravação com duas reservas" data-menor>
+            </div>
+          </div>
+          <ol class="visita__passos">
+          <li class="visita__passo is-ativo"><h3>A campanha inteira em um quadro</h3><p>Pendente, em andamento, aguardando aprovação e entregue. Cada canal tem uma cor, e a campanha em destaque mostra quanto falta.</p><button type="button" class="ampliar" data-ampliar="0">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>Tudo sobre a tarefa no mesmo lugar</h3><p>Canais, responsáveis, prazo e data de publicação. O checklist muda conforme o canal, e a linha do tempo guarda quem fez cada coisa.</p><button type="button" class="ampliar" data-ampliar="1">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>A conversa fica junto do trabalho</h3><p>A equipe conversa em tempo real sem sair do quadro. Cada mensagem pode ser ligada a uma tarefa.</p><button type="button" class="ampliar" data-ampliar="2">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>O mês inteiro de uma vez</h3><p>Prazos, publicações, entregas e reservas da sala de gravação aparecem no mesmo calendário, por mês ou por semana.</p><button type="button" class="ampliar" data-ampliar="3">Ver a tela inteira</button></li>
+          <li class="visita__passo"><h3>A sala de gravação sem choque de horário</h3><p>A reserva já inclui os equipamentos. O sistema deixa 45 minutos entre uma gravação e outra para organizar a sala.</p><button type="button" class="ampliar" data-ampliar="4">Ver a tela inteira</button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Quadro para experimentar (js/capta.js) ========== -->
+    <section class="pj-sec mkt" id="experimente" aria-labelledby="mkt-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="mkt-t">Agora mova uma tarefa você</h2>
+          <p class="lead">Arraste um cartão ou use os botões dele. É uma versão simplificada do quadro, com tarefas e pessoas inventadas.</p></div>
+        <div class="mk" data-mk>
+          <div class="mk__topo">
+            <span class="mk__marca"><svg aria-hidden="true"><use href="#capta-mark"/></svg><b>Captá</b> Marketing</span>
+            <div class="mk__abas" role="group" aria-label="Visão"><button type="button" data-mk-aba="quadro" aria-pressed="true">Quadro</button><button type="button" data-mk-aba="calendario" aria-pressed="false">Calendário</button></div>
+            <button type="button" class="mk__zera" data-mk-zera>Recomeçar</button>
+          </div>
+          <div data-mk-palco></div>
+        </div>
+        <ul class="tres">
+          <li><h3>Aprovação antes da entrega</h3><p>Quem executa envia. Quem coordena aprova ou pede um ajuste, e a tarefa volta para a pessoa certa.</p></li>
+          <li><h3>Acesso por pessoa</h3><p>Ver, cadastrar, editar e aprovar são permissões separadas. Quem só acompanha não altera nada.</p></li>
+          <li><h3>Relatório pronto para a reunião</h3><p>O período escolhido sai em PDF ou planilha. As ideias que ainda não viraram tarefa ficam guardadas em um banco próprio.</p></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="desmonte" id="por-tras" data-desmonte="monitor" data-luz="#FFA98F" data-chips="Flutter,Supabase,PostgreSQL,Cloudflare" data-pecas="[[0,0,1,0.0625,0.35],[0.011,0.078,0.245,0.04,0.7],[0.267,0.075,0.222,0.046,0.95],[0.0195,0.198,0.2215,0.133,0.75],[0.0195,0.341,0.2215,0.133,1],[0.0195,0.485,0.2215,0.158,0.8],[0.0195,0.654,0.2215,0.133,1.05],[0.266,0.198,0.2215,0.155,1.1],[0.266,0.364,0.2215,0.155,0.85],[0.5125,0.198,0.2215,0.133,0.8],[0.5125,0.341,0.2215,0.133,1.15],[0.5125,0.485,0.2215,0.093,0.9],[0.5125,0.588,0.2215,0.133,1.05],[0.759,0.198,0.2215,0.093,1],[0.759,0.302,0.2215,0.132,1.2],[0.319,0.884,0.362,0.077,1.35]]" style="--etapas:7;--luz:#FFA98F" aria-labelledby="por-tras-t">
+      <div class="desmonte__preso">
+        <div class="desmonte__palco"><img src="assets/capta/exp-fila.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Fila da vendedora no Captá" data-desmonte-tela data-menor></div>
+        <div class="container desmonte__texto">
+          <h2 id="por-tras-t">Por trás da tela</h2>
+          <ol>
+            <li data-etapa data-luz="#FFA98F" class="is-ativa"><h3>Este é o Captá inteiro</h3><p>Continue rolando. A tela se abre e mostra como cada parte foi construída.</p></li>
+            <li data-etapa data-luz="#7FE0F2"><h3>Primeiro, as peças</h3><p>Cada cartão, botão e filtro é uma peça feita em Flutter. Atrás delas ficam os serviços que mantêm o sistema no ar.</p></li>
+            <li data-etapa data-luz="#54C5F8"><h3>O contato acha a própria lista</h3><p>Esta regra em Dart olha a última conversa e decide entre primeiro contato, mensagem, follow-up e remarketing. Ninguém precisa arrumar a fila.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
+  if (!l.aberto || l.invalido) return null;
+  if (fixoNaListaDois(l)) return 2;
+
+  final base = baseCiclo(l);
+  if (base == null) return 1;
+  if (l.remarketingEm != null) return 4;
+  // …
+  final fu1 = ajustarJanela(
+    base.add(Duration(hours: a.fu1Horas)),
+    c.expediente,
+  );
+  return t.isBefore(fu1) ? 2 : 3;
+}</code></pre></li>
+            <li data-etapa data-luz="#4BE08F"><h3>O banco escolhe quem vem primeiro</h3><p>No PostgreSQL, o contato mais quente passa na frente. A trava do começo impede que a mesma fila seja abastecida duas vezes.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no"><code>perform pg_advisory_xact_lock(
+  hashtext('fila' || p_perfil::text));
+-- …
+with escolhidos as (
+  select c.id from candidatos_fila(p_perfil) c
+  order by c.prioritario desc,
+    case c.temperatura
+      when 'quente' then 0
+      when 'morno' then 1 else 2 end
+    -- …
+  limit v_add)
+update leads set na_fila_desde = now()
+where id in (select id from escolhidos)
+  and na_fila_desde is null;</code></pre></li>
+            <li data-etapa data-luz="#FFC58A"><h3>Cada um recebe só o que é seu</h3><p>A permissão mora no banco. A vendedora recebe os próprios contatos, e a gestão, os da própria faculdade. Nem mexendo na tela dá para ver os outros.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no"><code>create policy leads_ler
+  on public.leads
+  for select to authenticated
+  using (
+    instituicao_id = minha_instituicao()
+    and estou_ativo()
+    and (
+      sou_gestor()
+      or dono_id = auth.uid()
+    )
+  );</code></pre></li>
+            <li data-etapa data-luz="#A79FFF"><h3>Conferido por testes</h3><p>O aplicativo tem 304 testes automáticos. O banco do Marketing passou por 105 conferências, incluindo tentativas de fazer o que não pode.</p><pre data-arquivo="resumo dos testes" data-lingua="terminal" translate="no"><code>Aplicativo
+✓ 304 testes passaram
+
+Banco de dados do Marketing
+✓ 105 de 105 conferências
+
+✓ outra faculdade não lê nada
+✓ quem só visualiza não escreve
+✓ sem permissão, ninguém aprova
+✓ ninguém muda o próprio papel</code></pre></li>
+            <li data-etapa data-luz="#FFA98F"><h3>E volta a ser uma tela só</h3><p>Para a equipe, nada disso aparece. É abrir o navegador e trabalhar.</p></li>
+          </ol>
+          <p class="desmonte__nota">Trechos do código real do projeto.</p>
+        </div>
+        <div class="desmonte__pontos" role="group" aria-label="Etapas"><button type="button" data-ir-etapa class="is-ativo" aria-current="step" aria-label="Este é o Captá inteiro"></button><button type="button" data-ir-etapa aria-label="Primeiro, as peças"></button><button type="button" data-ir-etapa aria-label="O contato acha a própria lista"></button><button type="button" data-ir-etapa aria-label="O banco escolhe quem vem primeiro"></button><button type="button" data-ir-etapa aria-label="Cada um recebe só o que é seu"></button><button type="button" data-ir-etapa aria-label="Conferido por testes"></button><button type="button" data-ir-etapa aria-label="E volta a ser uma tela só"></button></div>
+      </div>
+    </section>
+
+    <!-- ========== Como foi construído ========== -->
+    <section class="pj-sec" id="construcao">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2">Como foi construído</h2></div>
+        <div class="feito-assim__grade">
+          <ol class="linha">
+            <li><b>20 de outubro</b><h3>Primeiro código</h3><p>A meta era ter três computadores ao vivo em dois dias.</p></li>
+            <li><b>22 de outubro</b><h3>Teste com a equipe</h3><p>A equipe inteira na mesma fila, em tempo real.</p></li>
+            <li><b>Primeiro dia de uso</b><h3>Correção no mesmo dia</h3><p>A fila trazia contatos já atendidos. O ajuste saiu antes do fim do dia.</p></li>
+            <li><b>Limite da hospedagem</b><h3>Mudança em um dia</h3><p>O plano grátis chegou ao limite, e o sistema passou para a Cloudflare.</p></li>
+            <li><b>16 de dezembro</b><h3>Fila em quatro listas</h3><p>A tela da vendedora foi refeita: o contato passa sozinho de uma lista para a outra.</p></li>
+            <li><b>20 a 23 de dezembro</b><h3>Marketing em uso</h3><p>Primeiro o quadro e a aprovação. Depois a conversa, a sala de gravação e os relatórios.</p></li>
+          </ol>
+          <div class="escolhas">
+            <h3>A regra fica no banco, não na tela</h3><p>Duas pessoas nunca pegam o mesmo contato, mesmo clicando juntas. Quem garante é o PostgreSQL.</p>
+            <h3>Tela nova com tour guiado</h3><p>Quando algo muda, o próprio sistema mostra o caminho, passo a passo. A equipe aprende usando.</p>
+            <h3>Pausa que congela o prazo</h3><p>A cada três atendimentos o sistema sugere uma pausa. A fila e os prazos param junto.</p>
+            <p class="feito">Flutter, Supabase, PostgreSQL e Cloudflare, com 40 versões do banco de dados desde outubro</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== Jogo ========== -->
+    <section class="pj-sec cp-game" id="jogo" aria-labelledby="cp-game-title">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="cp-game-title">Um minuto no lugar da vendedora</h2>
+          <p class="lead">Os contatos chegam com prazo. Chame, leia a resposta e registre como terminou, do jeito que a equipe faz todo dia.</p></div>
+        <div class="cp-game__box" data-cp-game>
+          <div class="cp-game__app">
+            <div class="cp-game__bar">
+              <span><svg aria-hidden="true"><use href="#capta-mark"/></svg><b>Captá</b> <em>Contatar agora</em></span>
+              <span class="cp-game__tools"><button type="button" class="cp-game__sound" data-g-sound aria-pressed="false">Som desligado</button><span class="cp-game__clock" data-g-clock>01:00</span></span>
+            </div>
+            <div class="cp-game__time" aria-hidden="true"><i data-g-timebar></i></div>
+            <div class="cp-game__stage" data-g-stage aria-live="polite">
+              <div class="cp-game__start">
+                <p class="cp-game__big">Pronta para o turno?</p>
+                <p>Responda rápido: contato quente espera pouco.</p>
+                <button class="btn btn--primary" type="button" data-g-start>Começar turno</button>
+                <p class="cp-game__best" data-g-best></p>
+              </div>
+            </div>
+            <p class="cp-game__keys" aria-hidden="true">Atalhos: <kbd>W</kbd> WhatsApp · <kbd>L</kbd> Ligar · <kbd>1</kbd>–<kbd>4</kbd> resultado</p>
+          </div>
+
+          <aside class="cp-game__side" aria-label="Painel da gestão ao vivo">
+            <p class="cp-game__side-title"><span class="cp-live"></span>Gestão ao vivo</p>
+            <ul class="cp-game__stats">
+              <li><b data-g-done>0</b><span>atendidos</span></li>
+              <li><b data-g-ins>0</b><span>inscritos</span></li>
+              <li><b data-g-ok>0%</b><span>registros certos</span></li>
+              <li><b data-g-lost>0</b><span>perdidos no prazo</span></li>
+            </ul>
+            <p class="cp-game__sub">Ranking do turno</p>
+            <ol class="cp-rank" data-g-rank>
+              <li class="is-me"><span>Você</span><b>0</b></li>
+              <li><span>Vendedora 1</span><b>0</b></li>
+              <li><span>Vendedora 2</span><b>0</b></li>
+            </ol>
+            <p class="cp-game__sub">Acontecendo agora</p>
+            <ol class="cp-game__feed" data-g-feed></ol>
+            <p class="cp-game__hint">No Captá de verdade, a gestora vê isso ao vivo, sem recarregar a página.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="pj-sec" id="duvidas">
+      <div class="container pj-duas">
+        <h2 class="h2">Dúvidas</h2>
+        <div class="faq">
+          <details open><summary>Precisa instalar alguma coisa?</summary><p>Não. O Captá abre no navegador, em qualquer computador.</p></details>
+          <details><summary>Dá para usar as planilhas que já temos?</summary><p>Sim. Você arrasta o arquivo .xlsx ou .csv, confere a prévia e importa. Telefones e cursos são padronizados no caminho.</p></details>
+          <details><summary>Funciona com a equipe toda ao mesmo tempo?</summary><p>Sim. Foi feito para isso: todos ao vivo, e cada contato com uma pessoa só.</p></details>
+          <details><summary>Como ficam os dados dos alunos?</summary><p>Cada instituição vê só os próprios dados e cada vendedora só os próprios contatos. Nenhum dado real aparece nesta página.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="pj-fala" id="contato">
+      <div class="container pj-fala__grade">
+        <div><h2>Sua equipe ainda trabalha na planilha?</h2><p>Conte como é hoje. Eu mostro o Captá funcionando e digo o que dá para adaptar.</p></div>
+        <div class="pj-fala__links">
+          <a class="btn btn--dark" href="https://wa.me/{{zap}}?text=Ol%C3%A1%21%20Quero%20ver%20o%20Capt%C3%A1%20funcionando" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a href="./#contato">Mandar uma mensagem pelo site</a>
+          <a href="mailto:{{email}}">{{email}}</a>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lupa" data-lupa aria-label="Tela ampliada">
+      <button type="button" class="lupa__fechar" data-lupa-fechar aria-label="Fechar">✕</button>
+    </dialog>
+  </main>
+
+{{rodape}}
+
+  <script src="js/main.js" defer></script>
+  <script src="js/projeto.js" defer></script>
+  <script src="js/equipe.js" defer></script>
+  <script src="js/capta.js" defer></script>
+</body>
+</html>

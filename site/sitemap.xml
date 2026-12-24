@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://calbartech.com.br/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/en/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/privacidade</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/en/privacy</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/controlkey</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/controlkey"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/controlkey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/controlkey"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/en/controlkey</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/controlkey"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/controlkey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/controlkey"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/capta</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/capta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/capta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/capta"/>
+  </url>
+  <url>
+    <loc>https://calbartech.com.br/en/capta</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/capta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/capta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/capta"/>
+  </url>
+</urlset>

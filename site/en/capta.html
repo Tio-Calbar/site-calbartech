@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Captá Gestão: CRM and Marketing for colleges | CalbarTech</title>
+  <meta name="description" content="A college’s contact spreadsheet became a real-time system with CRM and Marketing. See the screens and how it was built.">
+  <link rel="canonical" href="https://calbartech.com.br/en/capta">
+  <link rel="alternate" hreflang="pt-BR" href="https://calbartech.com.br/capta">
+  <link rel="alternate" hreflang="en" href="https://calbartech.com.br/en/capta">
+  <link rel="alternate" hreflang="x-default" href="https://calbartech.com.br/capta">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CalbarTech">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:url" content="https://calbartech.com.br/en/capta">
+  <meta property="og:title" content="Captá Gestão: CRM and Marketing for colleges">
+  <meta property="og:description" content="A college’s contact spreadsheet became a real-time system with CRM and Marketing. See the screens and how it was built.">
+  <meta property="og:image" content="https://calbartech.com.br/assets/capta/capta-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lead spreadsheet turning into the Captá Gestão screen">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#070C1A">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preload" href="../assets/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fontes/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css?v=705f2c8d">
+  <link rel="stylesheet" href="../css/projeto.css?v=705f2c8d">
+  <link rel="stylesheet" href="../css/capta.css?v=705f2c8d">
+  <link rel="stylesheet" href="../css/equipe.css?v=705f2c8d">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Captá Gestão",
+    "operatingSystem": "Web",
+    "applicationCategory": "BusinessApplication",
+    "description": "Student admissions system for schools and colleges: lead distribution, calls and team management in real time.",
+    "url": "https://calbartech.com.br/en/capta",
+    "inLanguage": "en",
+    "author": { "@type": "Organization", "name": "CalbarTech", "url": "https://calbartech.com.br/" }
+  }
+  </script>
+</head>
+<body class="page-capta">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="logo-mark" viewBox="0 0 440 492">
+      <polygon points="136,0 440,0 440,87 172,87 88,172 88,268 172,352 440,352 440,440 136,440 0,304 0,136" fill="#306AFF"/>
+      <polygon points="210,180 231,149 353,231 231,312 210,281 284,231" fill="#22D3EE"/>
+      <rect x="352" y="289" width="77" height="38" fill="#22D3EE"/>
+      <rect x="253" y="476" width="187" height="16" fill="#FF3B4E"/>
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="capta-mark" viewBox="0 0 32 32">
+      <path d="M6 4h20a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H14l-6 5v-5H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#4338CA"/>
+      <path d="M16 19v-9M12 14l4-4 4 4" fill="none" stroke="#F08A5D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__bar">
+      <a class="logo" href="./" aria-label="CalbarTech, home page">
+        <svg aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="brand" translate="no">Calbar<span>Tech</span></span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Main menu">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="./#servicos">Services</a></li>
+          <li class="nav__has-sub">
+            <button class="nav__sub-toggle" type="button" aria-expanded="false" aria-controls="submenu-portfolio">Portfolio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <ul class="nav__sub" id="submenu-portfolio">
+              <li><a href="controlkey"><i style="--c:#3BDD8E"></i><span>Control Key<small>Front desk keys on a tablet</small></span></a></li>
+              <li><a href="capta" class="is-active" aria-current="page"><i style="--c:#FFA98F"></i><span>Captá Gestão<small>CRM and Marketing for colleges</small></span></a></li>
+              <li><a href="./#la-galga"><i style="--c:#D8CBA4"></i><span>La Galga<small>Feeders built by the customer</small></span></a></li>
+              <li><a href="./#calendario"><i style="--c:#F2B45C"></i><span>Department Calendar<small>Every department on one board</small></span></a></li>
+              <li><a href="./#pauta"><i style="--c:#22D3EE"></i><span>Pauta<small>Legal jobs in one place</small></span></a></li>
+            </ul>
+          </li>
+          <li><a href="./#como-funciona">How it works</a></li>
+          <li><a href="./#sobre">About</a></li>
+          <li><a href="#contato">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="https://wa.me/5551980103049?text=Hi!%20I%20found%20the%20Capt%C3%A1%20page" target="_blank" rel="noopener">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-chat"/></svg>
+          Chat on WhatsApp
+        </a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <a href="../capta" lang="pt-BR" hreflang="pt-BR" data-lang-link>PT</a>
+          <a href="capta" lang="en" aria-current="true" data-lang-link>EN</a>
+        </div>
+        <a class="btn btn--primary btn--sm header__cta" href="https://wa.me/5551980103049?text=Hi!%20I%20found%20the%20Capt%C3%A1%20page" target="_blank" rel="noopener">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-chat"/></svg>
+          Chat on WhatsApp
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+          <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="pj pj--cp">
+    <!-- ========== Início: a planilha vira o Captá conforme a rolagem ========== -->
+    <section class="cp-sheet" id="inicio" aria-labelledby="cp-t">
+      <div class="cp-sheet__sticky">
+        <div class="container cp-sheet__layout">
+          <div class="cp-sheet__text">
+            <a class="pj-volta" href="./#portfolio">Back to the portfolio</a>
+            <p class="estado">In use at a college in southern Brazil</p>
+            <h1 id="cp-t" translate="no">Captá Gestão</h1>
+            <p class="pj-resumo">A college’s contact spreadsheet became a real-time system.</p>
+            <ol class="cp-steps" data-cp-steps>
+              <li class="is-on"><button type="button" class="cp-step" data-cp-go="0"><b>Spreadsheet</b>The same student shows up twice, and nobody knows who has already called.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="1"><b>Cleanup</b>Names and phone numbers are standardized. Duplicates become one.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="2"><b>Assignment</b>Each lead goes to one rep. The database guarantees it, even with the whole team online.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="3"><b>Queue</b>Each lead arrives with a deadline, a temperature and WhatsApp one click away.</button></li>
+              <li><button type="button" class="cp-step" data-cp-go="4"><b>Captá</b>The rep takes the lead and management follows along live.</button></li>
+            </ol>
+            <a class="btn pj-btn cp-sheet__cta" href="#crm">See inside the system</a>
+          </div>
+          <div class="cp-sheet__right">
+            <div class="cp-xl" data-cp-xl aria-hidden="true">
+              <div class="cp-xl__top">
+                <span class="cp-xl__excel"><i class="cp-xl__x">X</i>leads_2026_final_v3.xlsx</span>
+                <span class="cp-xl__app"><svg><use href="#capta-mark"/></svg><b>Captá</b> <em>Sales</em> <span class="cp-xl__online">Online</span></span>
+              </div>
+              <div class="cp-xl__formula"><span>fx</span>=COUNTIF(A:A,A2)</div>
+              <div class="cp-xl__grid">
+              <div class="cp-r cp-r--head"><span class="cp-c cp-c--n"></span><span class="cp-c">Lead</span><span class="cp-c">Course</span><span class="cp-c cp-c--o">Source</span><span class="cp-c">Who called</span></div>
+              <div class="cp-r is-bad"><span class="cp-c cp-c--n">2</span><span class="cp-c"><i class="cp-t cp-t--q">Hot</i>Lead 014</span><span class="cp-c">Law</span><span class="cp-c cp-c--o">Instagram</span><span class="cp-c cp-c--who"><span class="a">Reps 1 and 2</span><span class="b"><i class="cp-own" style="--o:#A79FFF">1</i>Rep 1</span></span><span class="cp-acts"><i>WhatsApp</i><i>Call</i></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">3</span><span class="cp-c"><i class="cp-t cp-t--m">Warm</i>Lead 015</span><span class="cp-c">Psychology</span><span class="cp-c cp-c--o">Website</span><span class="cp-c cp-c--who"><span class="a">Rep 2</span><span class="b"><i class="cp-own" style="--o:#FFA98F">2</i>Rep 2</span></span><span class="cp-acts"><i>WhatsApp</i><i>Call</i></span></div>
+              <div class="cp-r is-bad"><span class="cp-c cp-c--n">4</span><span class="cp-c"><i class="cp-t cp-t--f">Cold</i>Lead 016</span><span class="cp-c">Business</span><span class="cp-c cp-c--o">Ads</span><span class="cp-c cp-c--who"><span class="a">no record</span><span class="b"><i class="cp-own" style="--o:#3DD68C">3</i>Rep 3</span></span><span class="cp-acts"><i>WhatsApp</i><i>Call</i></span></div>
+              <div class="cp-r is-bad is-dup"><span class="cp-c cp-c--n">5</span><span class="cp-c">Lead 014</span><span class="cp-c">law</span><span class="cp-c cp-c--o">insta</span><span class="cp-c cp-c--who"><span class="a">Rep 2</span></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">6</span><span class="cp-c"><span class="a">lead 017</span><span class="b"><i class="cp-t cp-t--q">Hot</i>Lead 017</span></span><span class="cp-c"><span class="a">nursing</span><span class="b">Nursing</span></span><span class="cp-c cp-c--o"><span class="a">whats</span><span class="b">WhatsApp</span></span><span class="cp-c cp-c--who"><span class="a">no record</span><span class="b"><i class="cp-own" style="--o:#A79FFF">1</i>Rep 1</span></span><span class="cp-acts"><i>WhatsApp</i><i>Call</i></span></div>
+              <div class="cp-r is-bad is-dup"><span class="cp-c cp-c--n">7</span><span class="cp-c">LEAD 015</span><span class="cp-c">Psych</span><span class="cp-c cp-c--o">website</span><span class="cp-c cp-c--who"><span class="a">no record</span></span></div>
+              <div class="cp-r"><span class="cp-c cp-c--n">8</span><span class="cp-c"><span class="a">Lead 18</span><span class="b"><i class="cp-t cp-t--m">Warm</i>Lead 018</span></span><span class="cp-c">Education</span><span class="cp-c cp-c--o">School list</span><span class="cp-c cp-c--who"><span class="a">no record</span><span class="b"><i class="cp-own" style="--o:#FFA98F">2</i>Rep 2</span></span><span class="cp-acts"><i>WhatsApp</i><i>Call</i></span></div>
+              </div>
+            </div>
+            <div class="cp-final"><div class="palco3d palco3d--monitor" data-aparelho="monitor" data-giro="0.7" data-perto="0.9" data-apagado><img src="../assets/capta/exp-fila.webp" width="1920" height="1200" decoding="async" alt="Sales rep’s screen in Captá, with the day’s queue in four lists"></div></div>
+            <ul class="cp-metrics" data-cp-metrics>
+              <li class="is-bad"><b data-m="dup">2</b><span>duplicates</span></li>
+              <li class="is-bad"><b data-m="own">4</b><span>unassigned</span></li>
+              <li class="is-bad"><b data-m="ready">0</b><span>in the queue</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="cp-sheet__bar" aria-hidden="true"><i data-cp-progress></i></div>
+      </div>
+    </section>
+
+    <section class="fatos" aria-label="Captá in numbers">
+      <ul class="container">
+        <li><b>2 days</b><span>from the first code to the team’s first test</span></li>
+        <li><b>2 modules</b><span>in use: CRM and Marketing</span></li>
+        <li><b>304</b><span>automated tests in the app</span></li>
+        <li><b>1 rep</b><span>per lead, guaranteed by the database</span></li>
+      </ul>
+    </section>
+
+    <section class="pj-sec visita" id="crm" data-visita aria-labelledby="crm-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="crm-t">CRM: from first contact to enrollment</h2><p class="lead">This is the module for the college’s sales team. Screens come from demo mode, in Portuguese, with made-up data.</p><button class="pj-pausa" type="button" data-pausa data-pausar="Pause motion" data-continuar="Resume motion" hidden>Pause motion</button></div>
+        <div class="visita__grade">
+          <div class="visita__aparelho">
+            <div class="palco3d palco3d--monitor" data-aparelho="monitor" data-manual data-giro="0.55" data-perto="0.92">
+            <img src="../assets/capta/exp-importar.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Importing a spreadsheet with several tabs, with duplicates and invalid numbers counted" data-menor class="is-atual">
+            <img src="../assets/capta/exp-fila.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Rep’s queue in four lists: next in line, messages, follow-up and remarketing" data-menor>
+            <img src="../assets/capta/exp-lead.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Lead panel with the suggested message and keyboard shortcuts" data-menor>
+            <img src="../assets/capta/exp-gestao.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Manager view with alerts, live team and today’s breaks" data-menor>
+            <img src="../assets/capta/exp-metricas.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Metrics with funnel, objections, source and campaign" data-menor>
+            <img src="../assets/capta/exp-produtividade.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Productivity with a timeline of computer use and breaks for each person" data-menor>
+            </div>
+          </div>
+          <ol class="visita__passos">
+          <li class="visita__passo is-ativo"><h3>The whole spreadsheet goes in</h3><p>Management drops in the file and Captá reads every tab. It recognizes the columns, merges duplicates, sets invalid numbers aside and shows the result before saving.</p><button type="button" class="ampliar" data-ampliar="0">See the full screen</button></li>
+          <li class="visita__passo"><h3>Four lists say who to call now</h3><p>Next in line, Messages, Follow-up and Remarketing. Leads change lists on their own as the conversation moves, and anything overdue gets an orange stripe.</p><button type="button" class="ampliar" data-ampliar="1">See the full screen</button></li>
+          <li class="visita__passo"><h3>The right message is ready to send</h3><p>When a lead is opened, Captá suggests the text for that moment and that course. The rep sends it on WhatsApp and records the reply with a click or a keyboard shortcut.</p><button type="button" class="ampliar" data-ampliar="2">See the full screen</button></li>
+          <li class="visita__passo"><h3>Management sees what needs attention</h3><p>Overdue follow-ups show at the top, with the option to reassign. Right below, who is online or on a break, and how many leads are in each list.</p><button type="button" class="ampliar" data-ampliar="3">See the full screen</button></li>
+          <li class="visita__passo"><h3>From ad to enrollment, in numbers</h3><p>How many were contacted, replied, moved forward and enrolled. The most common objections and the return on each campaign sit side by side.</p><button type="button" class="ampliar" data-ampliar="4">See the full screen</button></li>
+          <li class="visita__passo"><h3>The team’s day on a timeline</h3><p>Active computer time appears next to the breaks recorded in Captá. Ranking, commissions and mystery shopper are one tab away.</p><button type="button" class="ampliar" data-ampliar="5">See the full screen</button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Marketing ========== -->
+
+    <section class="pj-sec visita" id="marketing" data-visita aria-labelledby="marketing-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="marketing-t">Marketing: from idea to approved delivery</h2><p class="lead">The second module in use organizes the communications team, with the same login as the CRM. These screens are from the demo too.</p></div>
+        <div class="visita__grade">
+          <div class="visita__aparelho">
+            <div class="palco3d palco3d--monitor" data-aparelho="monitor" data-manual data-giro="0.55" data-perto="0.92">
+            <img src="../assets/capta/mkt-quadro.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Marketing board with a featured campaign and four columns" data-menor class="is-atual">
+            <img src="../assets/capta/mkt-tarefa.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Open task with channels, checklist, notes and timeline" data-menor>
+            <img src="../assets/capta/mkt-conversa.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Marketing chat open next to the board" data-menor>
+            <img src="../assets/capta/mkt-calendario.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Monthly calendar with deadlines, publications and room bookings" data-menor>
+            <img src="../assets/capta/mkt-sala.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Recording room schedule with two bookings" data-menor>
+            </div>
+          </div>
+          <ol class="visita__passos">
+          <li class="visita__passo is-ativo"><h3>The whole campaign on one board</h3><p>Pending, in progress, awaiting approval and delivered. Each channel has a color, and the featured campaign shows how much is left.</p><button type="button" class="ampliar" data-ampliar="0">See the full screen</button></li>
+          <li class="visita__passo"><h3>Everything about the task in one place</h3><p>Channels, owners, deadline and publishing date. The checklist changes with the channel, and the timeline keeps track of who did what.</p><button type="button" class="ampliar" data-ampliar="1">See the full screen</button></li>
+          <li class="visita__passo"><h3>The chat stays next to the work</h3><p>The team chats in real time without leaving the board. Each message can be linked to a task.</p><button type="button" class="ampliar" data-ampliar="2">See the full screen</button></li>
+          <li class="visita__passo"><h3>The whole month at a glance</h3><p>Deadlines, publications, deliveries and recording room bookings share one calendar, by month or by week.</p><button type="button" class="ampliar" data-ampliar="3">See the full screen</button></li>
+          <li class="visita__passo"><h3>A recording room with no clashes</h3><p>Bookings include the equipment. The system keeps 45 minutes between recordings to reset the room.</p><button type="button" class="ampliar" data-ampliar="4">See the full screen</button></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Quadro para experimentar (js/capta.js) ========== -->
+    <section class="pj-sec mkt" id="experimente" aria-labelledby="mkt-t">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="mkt-t">Now move a task yourself</h2>
+          <p class="lead">Drag a card or use its buttons. This is a simplified version of the board, with made-up tasks and people.</p></div>
+        <div class="mk" data-mk>
+          <div class="mk__topo">
+            <span class="mk__marca"><svg aria-hidden="true"><use href="#capta-mark"/></svg><b>Captá</b> Marketing</span>
+            <div class="mk__abas" role="group" aria-label="View"><button type="button" data-mk-aba="quadro" aria-pressed="true">Board</button><button type="button" data-mk-aba="calendario" aria-pressed="false">Calendar</button></div>
+            <button type="button" class="mk__zera" data-mk-zera>Start over</button>
+          </div>
+          <div data-mk-palco></div>
+        </div>
+        <ul class="tres">
+          <li><h3>Approval before delivery</h3><p>Whoever does the work submits it. The coordinator approves it or asks for a change, and the task goes back to the right person.</p></li>
+          <li><h3>Access per person</h3><p>Viewing, creating, editing and approving are separate permissions. People who only follow along can’t change anything.</p></li>
+          <li><h3>Reports ready for the meeting</h3><p>The chosen period comes out as a PDF or a spreadsheet. Ideas that aren’t tasks yet are kept in their own bank.</p></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="desmonte" id="por-tras" data-desmonte="monitor" data-luz="#FFA98F" data-chips="Flutter,Supabase,PostgreSQL,Cloudflare" data-pecas="[[0,0,1,0.0625,0.35],[0.011,0.078,0.245,0.04,0.7],[0.267,0.075,0.222,0.046,0.95],[0.0195,0.198,0.2215,0.133,0.75],[0.0195,0.341,0.2215,0.133,1],[0.0195,0.485,0.2215,0.158,0.8],[0.0195,0.654,0.2215,0.133,1.05],[0.266,0.198,0.2215,0.155,1.1],[0.266,0.364,0.2215,0.155,0.85],[0.5125,0.198,0.2215,0.133,0.8],[0.5125,0.341,0.2215,0.133,1.15],[0.5125,0.485,0.2215,0.093,0.9],[0.5125,0.588,0.2215,0.133,1.05],[0.759,0.198,0.2215,0.093,1],[0.759,0.302,0.2215,0.132,1.2],[0.319,0.884,0.362,0.077,1.35]]" style="--etapas:7;--luz:#FFA98F" aria-labelledby="por-tras-t">
+      <div class="desmonte__preso">
+        <div class="desmonte__palco"><img src="../assets/capta/exp-fila.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Rep’s queue in Captá" data-desmonte-tela data-menor></div>
+        <div class="container desmonte__texto">
+          <h2 id="por-tras-t">Behind the screen</h2>
+          <ol>
+            <li data-etapa data-luz="#FFA98F" class="is-ativa"><h3>This is Captá in one piece</h3><p>Keep scrolling. The screen opens up and shows how each part was built.</p></li>
+            <li data-etapa data-luz="#7FE0F2"><h3>First, the parts</h3><p>Every card, button and filter is a part made in Flutter. Behind them are the services that keep the system running.</p></li>
+            <li data-etapa data-luz="#54C5F8"><h3>Each lead finds its own list</h3><p>This Dart rule looks at the last conversation and picks between first contact, message, follow-up and remarketing. Nobody has to tidy the queue.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
+  if (!l.aberto || l.invalido) return null;
+  if (fixoNaListaDois(l)) return 2;
+
+  final base = baseCiclo(l);
+  if (base == null) return 1;
+  if (l.remarketingEm != null) return 4;
+  // …
+  final fu1 = ajustarJanela(
+    base.add(Duration(hours: a.fu1Horas)),
+    c.expediente,
+  );
+  return t.isBefore(fu1) ? 2 : 3;
+}</code></pre></li>
+            <li data-etapa data-luz="#4BE08F"><h3>The database picks who comes first</h3><p>In PostgreSQL, the hottest lead goes first. The lock at the top keeps the same queue from being filled twice.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no"><code>perform pg_advisory_xact_lock(
+  hashtext('fila' || p_perfil::text));
+-- …
+with escolhidos as (
+  select c.id from candidatos_fila(p_perfil) c
+  order by c.prioritario desc,
+    case c.temperatura
+      when 'quente' then 0
+      when 'morno' then 1 else 2 end
+    -- …
+  limit v_add)
+update leads set na_fila_desde = now()
+where id in (select id from escolhidos)
+  and na_fila_desde is null;</code></pre></li>
+            <li data-etapa data-luz="#FFC58A"><h3>Everyone gets only what is theirs</h3><p>Permission lives in the database. Reps get their own leads, and management gets those of its own college. Even tampering with the screen won’t show the rest.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no"><code>create policy leads_ler
+  on public.leads
+  for select to authenticated
+  using (
+    instituicao_id = minha_instituicao()
+    and estou_ativo()
+    and (
+      sou_gestor()
+      or dono_id = auth.uid()
+    )
+  );</code></pre></li>
+            <li data-etapa data-luz="#A79FFF"><h3>Checked by tests</h3><p>The app has 304 automated tests. The Marketing database went through 105 checks, including attempts to do what isn’t allowed.</p><pre data-arquivo="test summary" data-lingua="terminal" translate="no"><code>App
+✓ 304 tests passed
+
+Marketing database
+✓ 105 of 105 checks
+
+✓ another college reads nothing
+✓ view-only users can't write
+✓ no permission, no approval
+✓ nobody changes their own role</code></pre></li>
+            <li data-etapa data-luz="#FFA98F"><h3>And it’s one screen again</h3><p>The team never sees any of this. They open the browser and get to work.</p></li>
+          </ol>
+          <p class="desmonte__nota">Excerpts from the project’s real code, written in Portuguese.</p>
+        </div>
+        <div class="desmonte__pontos" role="group" aria-label="Steps"><button type="button" data-ir-etapa class="is-ativo" aria-current="step" aria-label="This is Captá in one piece"></button><button type="button" data-ir-etapa aria-label="First, the parts"></button><button type="button" data-ir-etapa aria-label="Each lead finds its own list"></button><button type="button" data-ir-etapa aria-label="The database picks who comes first"></button><button type="button" data-ir-etapa aria-label="Everyone gets only what is theirs"></button><button type="button" data-ir-etapa aria-label="Checked by tests"></button><button type="button" data-ir-etapa aria-label="And it’s one screen again"></button></div>
+      </div>
+    </section>
+
+    <!-- ========== Como foi construído ========== -->
+    <section class="pj-sec" id="construcao">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2">How it was built</h2></div>
+        <div class="feito-assim__grade">
+          <ol class="linha">
+            <li><b>October 20</b><h3>First code</h3><p>The goal was three computers live within two days.</p></li>
+            <li><b>October 22</b><h3>Test with the team</h3><p>The whole team on the same queue, in real time.</p></li>
+            <li><b>First day in use</b><h3>Fixed the same day</h3><p>The queue was bringing back leads already contacted. The fix went out before the day ended.</p></li>
+            <li><b>Hosting limit</b><h3>Moved in one day</h3><p>The free plan hit its limit, and the system moved to Cloudflare.</p></li>
+            <li><b>December 16</b><h3>A queue in four lists</h3><p>The rep’s screen was rebuilt: leads move from one list to the next on their own.</p></li>
+            <li><b>December 20 to 23</b><h3>Marketing in use</h3><p>First the board and approvals. Then the chat, the recording room and the reports.</p></li>
+          </ol>
+          <div class="escolhas">
+            <h3>Rules live in the database, not on screen</h3><p>Two people never take the same lead, even if they click together. PostgreSQL guarantees it.</p>
+            <h3>New screens come with a guided tour</h3><p>When something changes, the system itself shows the way, step by step. The team learns by using it.</p>
+            <h3>Breaks that freeze the deadline</h3><p>After every three leads the system suggests a break. The queue and the deadlines stop too.</p>
+            <p class="feito">Flutter, Supabase, PostgreSQL and Cloudflare, with 40 database versions since October</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== Jogo ========== -->
+    <section class="pj-sec cp-game" id="jogo" aria-labelledby="cp-game-title">
+      <div class="container">
+        <div class="pj-cab"><h2 class="h2" id="cp-game-title">One minute as the sales rep</h2>
+          <p class="lead">Leads arrive with a deadline. Reach out, read the reply and record how it ended, just like the team does every day.</p></div>
+        <div class="cp-game__box" data-cp-game>
+          <div class="cp-game__app">
+            <div class="cp-game__bar">
+              <span><svg aria-hidden="true"><use href="#capta-mark"/></svg><b>Captá</b> <em>Contact now</em></span>
+              <span class="cp-game__tools"><button type="button" class="cp-game__sound" data-g-sound aria-pressed="false">Sound off</button><span class="cp-game__clock" data-g-clock>01:00</span></span>
+            </div>
+            <div class="cp-game__time" aria-hidden="true"><i data-g-timebar></i></div>
+            <div class="cp-game__stage" data-g-stage aria-live="polite">
+              <div class="cp-game__start">
+                <p class="cp-game__big">Ready for your shift?</p>
+                <p>Be quick: hot leads don’t wait long.</p>
+                <button class="btn btn--primary" type="button" data-g-start>Start shift</button>
+                <p class="cp-game__best" data-g-best></p>
+              </div>
+            </div>
+            <p class="cp-game__keys" aria-hidden="true">Shortcuts: <kbd>W</kbd> WhatsApp · <kbd>L</kbd> Call · <kbd>1</kbd>–<kbd>4</kbd> result</p>
+          </div>
+
+          <aside class="cp-game__side" aria-label="Live management panel">
+            <p class="cp-game__side-title"><span class="cp-live"></span>Management, live</p>
+            <ul class="cp-game__stats">
+              <li><b data-g-done>0</b><span>handled</span></li>
+              <li><b data-g-ins>0</b><span>applied</span></li>
+              <li><b data-g-ok>0%</b><span>logged right</span></li>
+              <li><b data-g-lost>0</b><span>lost to deadline</span></li>
+            </ul>
+            <p class="cp-game__sub">Shift ranking</p>
+            <ol class="cp-rank" data-g-rank>
+              <li class="is-me"><span>You</span><b>0</b></li>
+              <li><span>Rep 1</span><b>0</b></li>
+              <li><span>Rep 2</span><b>0</b></li>
+            </ol>
+            <p class="cp-game__sub">Happening now</p>
+            <ol class="cp-game__feed" data-g-feed></ol>
+            <p class="cp-game__hint">In the real Captá, the manager sees this live, without reloading the page.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="pj-sec" id="duvidas">
+      <div class="container pj-duas">
+        <h2 class="h2">Questions</h2>
+        <div class="faq">
+          <details open><summary>Do I need to install anything?</summary><p>No. Captá runs in the browser, on any computer.</p></details>
+          <details><summary>Can we use the spreadsheets we already have?</summary><p>Yes. Drop in the .xlsx or .csv file, check the preview and import. Phone numbers and courses are standardized along the way.</p></details>
+          <details><summary>Does it work with the whole team at once?</summary><p>Yes. That’s what it was made for: everyone live, and each lead with one person only.</p></details>
+          <details><summary>What about student data?</summary><p>Each institution sees only its own data, and each rep only their own leads. No real data appears on this page.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="pj-fala" id="contato">
+      <div class="container pj-fala__grade">
+        <div><h2>Is your team still working off a spreadsheet?</h2><p>Tell me how it works today. I’ll show you Captá running and what can be adapted.</p></div>
+        <div class="pj-fala__links">
+          <a class="btn btn--dark" href="https://wa.me/5551980103049?text=Hi%21%20I%20want%20to%20see%20Capt%C3%A1%20in%20action" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a href="./#contato">Send a message through the site</a>
+          <a href="mailto:calbartech@gmail.com">calbartech@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lupa" data-lupa aria-label="Enlarged screen">
+      <button type="button" class="lupa__fechar" data-lupa-fechar aria-label="Close">✕</button>
+    </dialog>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo" href="./" aria-label="CalbarTech, home page">
+        <svg aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="brand" translate="no">Calbar<span>Tech</span></span>
+      </a>
+      <span class="footer__tagline">WEBSITES · APPS · AUTOMATION</span>
+      <span>calbartech.com.br · <a href="tel:+5551980103049">+55 51 98010-3049</a></span>
+      <a href="privacy">Privacy policy</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=705f2c8d" defer></script>
+  <script src="../js/projeto.js?v=705f2c8d" defer></script>
+  <script src="../js/equipe.js?v=705f2c8d" defer></script>
+  <script src="../js/capta.js?v=705f2c8d" defer></script>
+</body>
+</html>
