@@ -4,8 +4,9 @@
 
   const ID = document.currentScript.dataset.ga4; // vem de ferramentas/dados.py
   const CHAVE = 'cookies-analytics'; // guarda a escolha neste navegador: 'sim' ou 'nao'
-  const aviso = document.querySelector('.cookies');
-  const abrir = document.querySelector('.footer__cookies');
+  // Nomes de classe sem "cookies": bloqueadores, como o do Brave, escondem os que têm
+  const aviso = document.querySelector('.medicao');
+  const abrir = document.querySelector('.footer__escolha');
 
   // Navegação privada pode bloquear o armazenamento: aí a escolha vale só para a página aberta
   function ler() {

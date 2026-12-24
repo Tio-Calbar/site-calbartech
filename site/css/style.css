@@ -511,7 +511,7 @@ ol {
   color: var(--white);
 }
 
-.footer__cookies {
+.footer__escolha {
   align-self: flex-start;
   min-height: 44px;
   padding: 0;
@@ -522,12 +522,12 @@ ol {
   text-decoration: underline;
   cursor: pointer;
 }
-.footer__cookies:hover {
+.footer__escolha:hover {
   color: var(--white);
 }
 
 /* ---------- Aviso de cookies: fica acima do botão do WhatsApp ---------- */
-.cookies {
+.medicao {
   position: fixed;
   left: 12px;
   right: 12px;
@@ -543,16 +543,16 @@ ol {
   line-height: 1.5;
   color: var(--text);
 }
-.cookies[hidden] {
+.medicao[hidden] {
   display: none;
 }
-.cookies__botoes {
+.medicao__botoes {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
   margin-top: 14px;
 }
-.cookies .btn {
+.medicao .btn {
   background: none;
   cursor: pointer;
 }
@@ -641,7 +641,7 @@ ol {
 }
 
 @media (min-width: 760px) {
-  .footer__cookies {
+  .footer__escolha {
     align-self: auto;
   }
   .footer__inner {
@@ -687,7 +687,7 @@ ol {
     font-size: 22px;
   }
 
-  .cookies {
+  .medicao {
     left: 24px;
     bottom: 24px;
   }
@@ -862,7 +862,7 @@ ol {
   }
 }
 @media print {
-  .cookies,
+  .medicao,
   .wa-float {
     display: none;
   }

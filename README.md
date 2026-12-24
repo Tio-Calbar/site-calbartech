@@ -36,5 +36,5 @@ npx serve site   # abre o site no computador
 - **Agentes que montam a página:** `js/equipe.js`. O texto já está todo no HTML; o código só revela no ritmo da rolagem.
 - **Pausar movimento:** para a abertura, os aparelhos, o vídeo e os agentes.
 - **Formulário:** entregue pelo Web3Forms. A `access_key` é pública e só envia mensagens para o e-mail cadastrado.
-- **Google Analytics:** `js/medicao.js`. A tag do GA4 só carrega depois do aceite no aviso de cookies, e dá para mudar a escolha em "Cookies", no rodapé. O ID da métrica fica em `ferramentas/dados.py`.
+- **Google Analytics:** `js/medicao.js`. A tag do GA4 só carrega depois do aceite no aviso de cookies, e dá para mudar a escolha em "Preferências de cookies", no rodapé. As classes não têm "cookies" no nome porque bloqueadores, como o do Brave, escondem esses elementos. O ID da métrica fica em `ferramentas/dados.py`.
 - **Segurança e cache:** `site/_headers`.
