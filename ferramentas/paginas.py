@@ -138,7 +138,7 @@ def montar(en):
         passos: (cor, título, texto, None ou (arquivo, linguagem, código))"""
         itens = []
         for i, (cor, h, p, cod) in enumerate(passos):
-            pre = f'<pre data-arquivo="{cod[0]}" data-lingua="{cod[1]}" translate="no"><code>{html.escape(cod[2], quote=False)}</code></pre>' if cod else ''
+            pre = f'<pre data-arquivo="{cod[0]}" data-lingua="{cod[1]}" translate="no" tabindex="0"><code>{html.escape(cod[2], quote=False)}</code></pre>' if cod else ''
             itens.append(f'<li data-etapa data-luz="{cor}"{" class=\"is-ativa\"" if i == 0 else ""}><h3>{h}</h3><p>{p}</p>{pre}</li>')
         pontos = ''.join(f'<button type="button" data-ir-etapa{" class=\"is-ativo\" aria-current=\"step\"" if i == 0 else ""} aria-label="{h}"></button>' for i, (_, h, _, _) in enumerate(passos))
         w, a = (1920, 1202) if tipo == 'tablet' else (1920, 1200)

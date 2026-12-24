@@ -245,7 +245,7 @@ ol {
   color: var(--white);
 }
 .brand span {
-  color: var(--blue);
+  color: #4279ff; /* azul da marca, um tom mais claro para o texto ter contraste */
 }
 
 /* ---------- Topo ---------- */

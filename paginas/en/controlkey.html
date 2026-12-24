@@ -112,7 +112,7 @@
           <ol>
             <li data-etapa data-luz="#3BDD8E" class="is-ativa"><h3>This is the front desk tablet</h3><p>Keep scrolling. The device opens up and shows how each part was built.</p></li>
             <li data-etapa data-luz="#7FE0F2"><h3>First, the parts</h3><p>Every key, filter and button is a part made with Jetpack Compose. Behind them, the database lives on the tablet itself, which is why it works offline.</p></li>
-            <li data-etapa data-luz="#54C5F8"><h3>Speech becomes a record</h3><p>“Maria Souza, chave 12.” The app separates the name from the number and even understands spelled-out numbers like “vinte e um” (21). These tests check it.</p><pre data-arquivo="InterpretadorVozTest.kt" data-lingua="kotlin" translate="no"><code>@Test
+            <li data-etapa data-luz="#54C5F8"><h3>Speech becomes a record</h3><p>“Maria Souza, chave 12.” The app separates the name from the number and even understands spelled-out numbers like “vinte e um” (21). These tests check it.</p><pre data-arquivo="InterpretadorVozTest.kt" data-lingua="kotlin" translate="no" tabindex="0"><code>@Test
 fun nomeEChave() {
     val r = InterpretadorVoz
         .interpretar("Maria Souza, chave 12")
@@ -125,7 +125,7 @@ fun numeroComposto() {
     assertEquals(21, InterpretadorVoz
         .interpretar("Pedro chave vinte e um").chave)
 }</code></pre></li>
-            <li data-etapa data-luz="#FF9F6B"><h3>It saves everything or nothing</h3><p>The key, the person and the history change together. If anything fails halfway, the record goes back to what it was.</p><pre data-arquivo="ChaveRepository.kt" data-lingua="kotlin" translate="no"><code>suspend fun registrarMovimentacao(
+            <li data-etapa data-luz="#FF9F6B"><h3>It saves everything or nothing</h3><p>The key, the person and the history change together. If anything fails halfway, the record goes back to what it was.</p><pre data-arquivo="ChaveRepository.kt" data-lingua="kotlin" translate="no" tabindex="0"><code>suspend fun registrarMovimentacao(
     numeroChave: Int,
     nomeFuncionario: String,
     tipo: String,
@@ -136,7 +136,7 @@ fun numeroComposto() {
         ?: return@withTransaction null
     // …
 }</code></pre></li>
-            <li data-etapa data-luz="#FFD166"><h3>The shift knows what time it is</h3><p>The app works out who should be at the desk right now, even when the night shift runs past midnight.</p><pre data-arquivo="Turnos.kt" data-lingua="kotlin" translate="no"><code>// Esperado: o último que já assumiu hoje;
+            <li data-etapa data-luz="#FFD166"><h3>The shift knows what time it is</h3><p>The app works out who should be at the desk right now, even when the night shift runs past midnight.</p><pre data-arquivo="Turnos.kt" data-lingua="kotlin" translate="no" tabindex="0"><code>// Esperado: o último que já assumiu hoje;
 // se ninguém ainda, o último de ontem
 val indiceEsperado = ativos
     .indexOfLast { it.inicioMinutos &lt;= agoraMin }
@@ -148,7 +148,7 @@ if (indiceEsperado &gt;= 0) {
     esperado = ativos.last()
     // …
 }</code></pre></li>
-            <li data-etapa data-luz="#A79FFF"><h3>Updating without losing history</h3><p>Version 2.0 only added columns and tables to the existing database. A test checks that nothing is lost along the way.</p><pre data-arquivo="Migracoes.kt" data-lingua="kotlin" translate="no"><code>val MIGRATION_4_5 = object : Migration(4, 5) {
+            <li data-etapa data-luz="#A79FFF"><h3>Updating without losing history</h3><p>Version 2.0 only added columns and tables to the existing database. A test checks that nothing is lost along the way.</p><pre data-arquivo="Migracoes.kt" data-lingua="kotlin" translate="no" tabindex="0"><code>val MIGRATION_4_5 = object : Migration(4, 5) {
     override fun migrate(db: SupportSQLiteDatabase) {
         // Colunas novas em tabelas existentes
         db.execSQL("ALTER TABLE `chaves` " +

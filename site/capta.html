@@ -30,10 +30,10 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fontes/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=705f2c8d">
-  <link rel="stylesheet" href="css/projeto.css?v=705f2c8d">
-  <link rel="stylesheet" href="css/capta.css?v=705f2c8d">
-  <link rel="stylesheet" href="css/equipe.css?v=705f2c8d">
+  <link rel="stylesheet" href="css/style.css?v=8cda8837">
+  <link rel="stylesheet" href="css/projeto.css?v=8cda8837">
+  <link rel="stylesheet" href="css/capta.css?v=8cda8837">
+  <link rel="stylesheet" href="css/equipe.css?v=8cda8837">
 
   <script type="application/ld+json">
   {
@@ -256,7 +256,7 @@
           <ol>
             <li data-etapa data-luz="#FFA98F" class="is-ativa"><h3>Este é o Captá inteiro</h3><p>Continue rolando. A tela se abre e mostra como cada parte foi construída.</p></li>
             <li data-etapa data-luz="#7FE0F2"><h3>Primeiro, as peças</h3><p>Cada cartão, botão e filtro é uma peça feita em Flutter. Atrás delas ficam os serviços que mantêm o sistema no ar.</p></li>
-            <li data-etapa data-luz="#54C5F8"><h3>O contato acha a própria lista</h3><p>Esta regra em Dart olha a última conversa e decide entre primeiro contato, mensagem, follow-up e remarketing. Ninguém precisa arrumar a fila.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
+            <li data-etapa data-luz="#54C5F8"><h3>O contato acha a própria lista</h3><p>Esta regra em Dart olha a última conversa e decide entre primeiro contato, mensagem, follow-up e remarketing. Ninguém precisa arrumar a fila.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no" tabindex="0"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
   if (!l.aberto || l.invalido) return null;
   if (fixoNaListaDois(l)) return 2;
 
@@ -270,7 +270,7 @@
   );
   return t.isBefore(fu1) ? 2 : 3;
 }</code></pre></li>
-            <li data-etapa data-luz="#4BE08F"><h3>O banco escolhe quem vem primeiro</h3><p>No PostgreSQL, o contato mais quente passa na frente. A trava do começo impede que a mesma fila seja abastecida duas vezes.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no"><code>perform pg_advisory_xact_lock(
+            <li data-etapa data-luz="#4BE08F"><h3>O banco escolhe quem vem primeiro</h3><p>No PostgreSQL, o contato mais quente passa na frente. A trava do começo impede que a mesma fila seja abastecida duas vezes.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no" tabindex="0"><code>perform pg_advisory_xact_lock(
   hashtext('fila' || p_perfil::text));
 -- …
 with escolhidos as (
@@ -284,7 +284,7 @@ with escolhidos as (
 update leads set na_fila_desde = now()
 where id in (select id from escolhidos)
   and na_fila_desde is null;</code></pre></li>
-            <li data-etapa data-luz="#FFC58A"><h3>Cada um recebe só o que é seu</h3><p>A permissão mora no banco. A vendedora recebe os próprios contatos, e a gestão, os da própria faculdade. Nem mexendo na tela dá para ver os outros.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no"><code>create policy leads_ler
+            <li data-etapa data-luz="#FFC58A"><h3>Cada um recebe só o que é seu</h3><p>A permissão mora no banco. A vendedora recebe os próprios contatos, e a gestão, os da própria faculdade. Nem mexendo na tela dá para ver os outros.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no" tabindex="0"><code>create policy leads_ler
   on public.leads
   for select to authenticated
   using (
@@ -295,7 +295,7 @@ where id in (select id from escolhidos)
       or dono_id = auth.uid()
     )
   );</code></pre></li>
-            <li data-etapa data-luz="#A79FFF"><h3>Conferido por testes</h3><p>O aplicativo tem 304 testes automáticos. O banco do Marketing passou por 105 conferências, incluindo tentativas de fazer o que não pode.</p><pre data-arquivo="resumo dos testes" data-lingua="terminal" translate="no"><code>Aplicativo
+            <li data-etapa data-luz="#A79FFF"><h3>Conferido por testes</h3><p>O aplicativo tem 304 testes automáticos. O banco do Marketing passou por 105 conferências, incluindo tentativas de fazer o que não pode.</p><pre data-arquivo="resumo dos testes" data-lingua="terminal" translate="no" tabindex="0"><code>Aplicativo
 ✓ 304 testes passaram
 
 Banco de dados do Marketing
@@ -420,9 +420,9 @@ Banco de dados do Marketing
     </div>
   </footer>
 
-  <script src="js/main.js?v=705f2c8d" defer></script>
-  <script src="js/projeto.js?v=705f2c8d" defer></script>
-  <script src="js/equipe.js?v=705f2c8d" defer></script>
-  <script src="js/capta.js?v=705f2c8d" defer></script>
+  <script src="js/main.js?v=8cda8837" defer></script>
+  <script src="js/projeto.js?v=8cda8837" defer></script>
+  <script src="js/equipe.js?v=8cda8837" defer></script>
+  <script src="js/capta.js?v=8cda8837" defer></script>
 </body>
 </html>

@@ -30,10 +30,10 @@
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preload" href="../assets/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fontes/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=705f2c8d">
-  <link rel="stylesheet" href="../css/projeto.css?v=705f2c8d">
-  <link rel="stylesheet" href="../css/capta.css?v=705f2c8d">
-  <link rel="stylesheet" href="../css/equipe.css?v=705f2c8d">
+  <link rel="stylesheet" href="../css/style.css?v=8cda8837">
+  <link rel="stylesheet" href="../css/projeto.css?v=8cda8837">
+  <link rel="stylesheet" href="../css/capta.css?v=8cda8837">
+  <link rel="stylesheet" href="../css/equipe.css?v=8cda8837">
 
   <script type="application/ld+json">
   {
@@ -256,7 +256,7 @@
           <ol>
             <li data-etapa data-luz="#FFA98F" class="is-ativa"><h3>This is Captá in one piece</h3><p>Keep scrolling. The screen opens up and shows how each part was built.</p></li>
             <li data-etapa data-luz="#7FE0F2"><h3>First, the parts</h3><p>Every card, button and filter is a part made in Flutter. Behind them are the services that keep the system running.</p></li>
-            <li data-etapa data-luz="#54C5F8"><h3>Each lead finds its own list</h3><p>This Dart rule looks at the last conversation and picks between first contact, message, follow-up and remarketing. Nobody has to tidy the queue.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
+            <li data-etapa data-luz="#54C5F8"><h3>Each lead finds its own list</h3><p>This Dart rule looks at the last conversation and picks between first contact, message, follow-up and remarketing. Nobody has to tidy the queue.</p><pre data-arquivo="regras_v2.dart" data-lingua="dart" translate="no" tabindex="0"><code>int? listaTrello(Lead l, AjustesV2 a, /* … */) {
   if (!l.aberto || l.invalido) return null;
   if (fixoNaListaDois(l)) return 2;
 
@@ -270,7 +270,7 @@
   );
   return t.isBefore(fu1) ? 2 : 3;
 }</code></pre></li>
-            <li data-etapa data-luz="#4BE08F"><h3>The database picks who comes first</h3><p>In PostgreSQL, the hottest lead goes first. The lock at the top keeps the same queue from being filled twice.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no"><code>perform pg_advisory_xact_lock(
+            <li data-etapa data-luz="#4BE08F"><h3>The database picks who comes first</h3><p>In PostgreSQL, the hottest lead goes first. The lock at the top keeps the same queue from being filled twice.</p><pre data-arquivo="abastecer_fila.sql" data-lingua="sql" translate="no" tabindex="0"><code>perform pg_advisory_xact_lock(
   hashtext('fila' || p_perfil::text));
 -- …
 with escolhidos as (
@@ -284,7 +284,7 @@ with escolhidos as (
 update leads set na_fila_desde = now()
 where id in (select id from escolhidos)
   and na_fila_desde is null;</code></pre></li>
-            <li data-etapa data-luz="#FFC58A"><h3>Everyone gets only what is theirs</h3><p>Permission lives in the database. Reps get their own leads, and management gets those of its own college. Even tampering with the screen won’t show the rest.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no"><code>create policy leads_ler
+            <li data-etapa data-luz="#FFC58A"><h3>Everyone gets only what is theirs</h3><p>Permission lives in the database. Reps get their own leads, and management gets those of its own college. Even tampering with the screen won’t show the rest.</p><pre data-arquivo="permissoes.sql" data-lingua="sql" translate="no" tabindex="0"><code>create policy leads_ler
   on public.leads
   for select to authenticated
   using (
@@ -295,7 +295,7 @@ where id in (select id from escolhidos)
       or dono_id = auth.uid()
     )
   );</code></pre></li>
-            <li data-etapa data-luz="#A79FFF"><h3>Checked by tests</h3><p>The app has 304 automated tests. The Marketing database went through 105 checks, including attempts to do what isn’t allowed.</p><pre data-arquivo="test summary" data-lingua="terminal" translate="no"><code>App
+            <li data-etapa data-luz="#A79FFF"><h3>Checked by tests</h3><p>The app has 304 automated tests. The Marketing database went through 105 checks, including attempts to do what isn’t allowed.</p><pre data-arquivo="test summary" data-lingua="terminal" translate="no" tabindex="0"><code>App
 ✓ 304 tests passed
 
 Marketing database
@@ -420,9 +420,9 @@ Marketing database
     </div>
   </footer>
 
-  <script src="../js/main.js?v=705f2c8d" defer></script>
-  <script src="../js/projeto.js?v=705f2c8d" defer></script>
-  <script src="../js/equipe.js?v=705f2c8d" defer></script>
-  <script src="../js/capta.js?v=705f2c8d" defer></script>
+  <script src="../js/main.js?v=8cda8837" defer></script>
+  <script src="../js/projeto.js?v=8cda8837" defer></script>
+  <script src="../js/equipe.js?v=8cda8837" defer></script>
+  <script src="../js/capta.js?v=8cda8837" defer></script>
 </body>
 </html>
