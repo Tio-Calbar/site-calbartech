@@ -1,7 +1,7 @@
 """O que se repete no site: contato, menu e textos comuns. Mude aqui e rode: python3 ferramentas/montar.py"""
 
 ZAP = '5551980103049'
-EMAIL = 'calbartech@gmail.com'
+EMAIL = 'contato@calbartech.com.br'
 
 # Submenu Portfólio: (endereço, cor, (nome, descrição) em português, (nome, descrição) em inglês)
 PROJETOS = [
