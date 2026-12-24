@@ -2,6 +2,7 @@
 
 ZAP = '5551980103049'
 EMAIL = 'contato@calbartech.com.br'
+GA4 = 'G-TYER25YFGL'  # ID da métrica no Google Analytics
 
 # Submenu Portfólio: (endereço, cor, (nome, descrição) em português, (nome, descrição) em inglês)
 PROJETOS = [
@@ -19,6 +20,8 @@ TEXTOS = {
         'idioma': 'Idioma', 'pagina-inicial': 'CalbarTech, página inicial', 'topo': 'CalbarTech, voltar ao início',
         'lema': 'SITES · APPS · AUTOMAÇÃO', 'telefone': '(51) 98010-3049',
         'privacidade': 'Política de privacidade', 'privacidade-url': 'privacidade',
+        'cookies': 'Cookies', 'cookies-sim': 'Aceitar', 'cookies-nao': 'Recusar',
+        'cookies-texto': 'Posso usar cookies do Google Analytics para contar as visitas e melhorar o site? Eles só ligam se você aceitar.',
     },
     'en': {
         'menu': 'Main menu', 'inicio': 'Home', 'servicos': 'Services', 'portfolio': 'Portfolio', 'como': 'How it works',
@@ -26,6 +29,8 @@ TEXTOS = {
         'idioma': 'Language', 'pagina-inicial': 'CalbarTech, home page', 'topo': 'CalbarTech, back to top',
         'lema': 'WEBSITES · APPS · AUTOMATION', 'telefone': '+55 51 98010-3049',
         'privacidade': 'Privacy policy', 'privacidade-url': 'privacy',
+        'cookies': 'Cookies', 'cookies-sim': 'Accept', 'cookies-nao': 'Decline',
+        'cookies-texto': 'May I use Google Analytics cookies to count visits and improve this website? They only turn on if you accept.',
     },
 }
 

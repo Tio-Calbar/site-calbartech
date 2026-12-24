@@ -3,7 +3,7 @@
 Também põe ?v= no CSS e no JS, para ninguém ver a página nova com o estilo antigo.
 Uso: python3 ferramentas/montar.py"""
 import hashlib, pathlib, re, urllib.parse
-from dados import EMAIL, PAGINAS, PROJETOS, TEXTOS, ZAP
+from dados import EMAIL, GA4, PAGINAS, PROJETOS, TEXTOS, ZAP
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SITE, PAGINAS_DIR = RAIZ / 'site', RAIZ / 'paginas'
@@ -59,7 +59,7 @@ def montar(nome, lingua, texto):
         'idiomas': idiomas(nome, lingua),
         'estilos': '\n'.join(f'  <link rel="stylesheet" href="{raiz}css/{e}.css">' for e in estilos),
         'zap-pagina': zap(mensagem[lingua == 'en']) if mensagem else '',
-        'zap': ZAP, 'email': EMAIL, 'raiz': raiz, 'casa': casa, 'pasta': '/' if nome == '404' else '',
+        'zap': ZAP, 'email': EMAIL, 'ga4': GA4, 'raiz': raiz, 'casa': casa, 'pasta': '/' if nome == '404' else '',
         'inicio': '#inicio' if inicial else casa,
         'ancora': '#' if inicial else casa + '#',
         'rotulo-inicio': t['pagina-inicial'],

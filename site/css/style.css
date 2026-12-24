@@ -511,6 +511,52 @@ ol {
   color: var(--white);
 }
 
+.footer__cookies {
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.footer__cookies:hover {
+  color: var(--white);
+}
+
+/* ---------- Aviso de cookies: fica acima do botão do WhatsApp ---------- */
+.cookies {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 92px;
+  z-index: 46;
+  max-width: 400px;
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--border-2);
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+}
+.cookies[hidden] {
+  display: none;
+}
+.cookies__botoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+.cookies .btn {
+  background: none;
+  cursor: pointer;
+}
+
 /* ---------- Botão flutuante de WhatsApp ---------- */
 .wa-float {
   position: fixed;
@@ -595,6 +641,9 @@ ol {
 }
 
 @media (min-width: 760px) {
+  .footer__cookies {
+    align-self: auto;
+  }
   .footer__inner {
     flex-direction: row;
     flex-wrap: wrap;
@@ -636,6 +685,11 @@ ol {
   }
   .header .brand {
     font-size: 22px;
+  }
+
+  .cookies {
+    left: 24px;
+    bottom: 24px;
   }
 
   .menu-toggle {
@@ -808,6 +862,7 @@ ol {
   }
 }
 @media print {
+  .cookies,
   .wa-float {
     display: none;
   }
